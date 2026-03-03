@@ -99,7 +99,7 @@ WSGI_APPLICATION = 'kisinia_project.wsgi.application'
 
 DATABASE_URL = os.getenv(
     'DATABASE_URL',
-    'postgresql://neondb_owner:npg_mwoEn5Jdgrk9@ep-misty-art-ai0c9ci4-pooler.c-4.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require'
+    'postgresql://neondb_owner:npg_gtrC25MfARql@ep-billowing-truth-aiw66al5-pooler.c-4.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require'
 )
 
 if dj_database_url and DATABASE_URL:
